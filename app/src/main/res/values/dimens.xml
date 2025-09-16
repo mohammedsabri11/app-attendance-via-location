@@ -1,0 +1,75 @@
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="nav_header_vertical_spacing">8dp</dimen>
+    <dimen name="nav_header_height">116dp</dimen>
+
+
+    <!-- Brush sizes -->
+
+
+    <dimen name="small_size">10sp</dimen>
+
+    <dimen name="medium_brush">20dp</dimen>
+
+    <dimen name="medium_size">20sp</dimen>
+
+    <dimen name="large_brush">30dp</dimen>
+
+    <dimen name="large_size">30sp</dimen>
+
+
+    <dimen name="h_edittext">35dp</dimen>
+    <dimen name="h_edittextlogin">40dp</dimen>
+    <dimen name="h_textlabel">36dp</dimen>
+    <dimen name="label_text_size">14sp</dimen>
+    <dimen name="title_text_size">14sp</dimen>
+    <dimen name="title_text">12sp</dimen>
+    <dimen name="list_text_size">12sp</dimen>
+    <dimen name="padding_left">33dp</dimen>
+    <dimen name="padding_right">33dp</dimen>
+    <dimen name="padding_buttom">33dp</dimen>
+    <dimen name="margin_up_title">42dp</dimen>
+    <dimen name="margin_up_field">12dp</dimen>
+    <dimen name="h_cardview">42dp</dimen>
+    <dimen name="list_item_h">38dp</dimen>
+    <dimen name="h_splashbut">46dp</dimen>
+    <dimen name="text_size">16sp</dimen>
+    <dimen name="s_edittext_pad_left">12dp</dimen>
+    <dimen name="textsize_edittext">14sp</dimen>
+    <dimen name="appbar_padding_top">8dp</dimen>
+    <dimen name="headerTextSize">16sp</dimen>
+    <dimen name="layou_margin_top">11dp</dimen>
+
+    <dimen name="marginlr">33dp</dimen>
+    <dimen name="margint">6dp</dimen>
+    <dimen name="padd">11dp</dimen>
+    <dimen name="padbu">22dp</dimen>
+    <dimen name="checktxtsize">14dp</dimen>
+    <dimen name="text_margin">16dp</dimen>
+    <dimen name="bu_margin">16dp</dimen>
+    <dimen name="text_w">188dp</dimen>
+    <dimen name="text_h">44dp</dimen>
+    <dimen name="spi_h">44dp</dimen>
+    <dimen name="spi_w">188dp</dimen>
+    <dimen name="groupmargint">16dp</dimen>
+    <dimen name="textv_w">88dp</dimen>
+
+
+    <dimen name="icon_top_margin">24dp</dimen>
+    <dimen name="icon_bottom_margin">24dp</dimen>
+    <dimen name="title_bottom_margin">16dp</dimen>
+    <dimen name="field_width_standard">160dp</dimen>
+
+    <dimen name="standard_field_width">160dp</dimen>
+    <dimen name="margin_1">8dp</dimen>
+    <dimen name="margin_2">16dp</dimen>
+
+</resources>
+
+
+
+

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+
+    android:padding="12dp"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_height="match_parent"
+    android:paddingBottom="22dp"
+
+    tools:context=".SplashActivity">
+
+    <ImageView
+        android:layout_marginTop="39dp"
+        android:layout_width="match_parent"
+        android:layout_marginRight="1dp"
+        android:layout_marginLeft="1dp"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/bac"
+
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+
+        android:text="Welcome please click from Button bellow to continue"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="4dp"
+        android:textSize="16sp"
+        android:padding="@dimen/padd"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimary"
+        android:layout_marginLeft="@dimen/marginlr"
+        android:layout_marginRight="@dimen/marginlr"
+
+        />
+    <Button
+
+        android:text="Register Orgnization"
+        android:id="@+id/register_bu"
+        style="@style/buttonstyle"
+        android:layout_marginBottom="11dp"
+
+        />
+    <Button
+
+        android:text="LogIn"
+        android:id="@+id/login_bu"
+        style="@style/buttonstyle"
+android:layout_marginBottom="33dp"
+
+        />
+
+</LinearLayout>

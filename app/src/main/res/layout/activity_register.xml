@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+
+tools:context=".adminactivities.RegisterOrganizationActivity">
+
+ <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingRight="22dp"
+    android:paddingLeft="22dp"
+     android:paddingBottom="22dp"
+    android:gravity="center"
+
+    >
+
+     <ImageView
+         android:id="@+id/imageView"
+         android:layout_width="222dp"
+         android:layout_height="122dp"
+         android:layout_marginTop="33dp"
+         android:layout_marginBottom="22dp"
+         android:layout_gravity="center"
+         android:background="@drawable/bac"
+
+         />
+     <EditText
+         style="@style/edittextsty2"
+         android:id = "@+id/reg_org_nameEditText"
+         android:hint = "@string/orgname"
+
+android:layout_marginTop="21dp"
+
+
+
+         android:inputType="textPersonName"/>
+     <EditText
+         android:id="@+id/time_in"
+         style="@style/edittextsty2"
+         android:drawableEnd="@drawable/ic_date_range_black_24dp"
+
+         android:inputType="time"
+         android:focusable="false"
+         android:hint="Attendance Time In H:I:S"
+         />
+     <EditText
+         android:id="@+id/time_out"
+         style="@style/edittextsty2"
+         android:drawableEnd="@drawable/ic_date_range_black_24dp"
+
+         android:inputType="time"
+         android:focusable="false"
+         android:hint="Attendance Time Out H:I:S"
+         />
+    <EditText
+        style="@style/edittextsty2"
+        android:id = "@+id/reg_nameEditText"
+        android:hint = "@string/name"
+
+
+
+
+
+
+        android:inputType="textPersonName"/>
+
+    <EditText
+        android:id="@+id/reg_phoneEditText"
+        style="@style/edittextsty2"
+        android:hint="@string/phone"
+
+        android:inputType="phone" />
+    <EditText
+        android:id="@+id/reg_emailEditText"
+        style="@style/edittextsty2"
+        android:hint="@string/Email"
+
+        android:inputType="textEmailAddress" />
+    <EditText
+        android:id="@+id/reg_usernameEditText"
+        style="@style/edittextsty2"
+        android:hint="User name"
+
+        android:inputType="text" />
+    <EditText
+        style="@style/edittextsty2"
+        android:inputType="textPassword"
+
+        android:id="@+id/reg_passwordEditText"
+
+        android:hint="@string/Password" />
+    <EditText
+
+        style="@style/edittextsty2"
+        android:inputType="textPassword"
+
+        android:id="@+id/reg_confirmPasswordEditText"
+
+        android:padding="6dp"
+
+        android:hint="@string/confirmPassword" />
+     <Button
+         style="@style/loginStyledButton"
+         android:id="@+id/get_lococation"
+         android:layout_marginTop="22dp"
+         android:text="Get Location"
+         />
+     <Button
+         android:id="@+id/reg_registerButton"
+
+         android:layout_marginTop="12dp"
+         style="@style/loginStyledButton"
+         android:text="@string/Register"
+         />
+
+
+
+
+
+
+</LinearLayout>
+
+</ScrollView>

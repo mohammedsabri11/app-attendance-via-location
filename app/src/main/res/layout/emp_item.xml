@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    cardCornerRadius="6dp"
+    android:transitionGroup="true"
+    android:id="@+id/cl"
+    cardElevation="6dp"
+    android:background="@color/white">
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+
+    >
+
+    <LinearLayout
+      android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+android:id="@+id/la1"
+        >
+
+
+        <ImageButton
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@mipmap/ic_profile"
+        android:layout_gravity="center"
+            android:gravity="center"
+            android:padding="2dp"
+            android:layout_weight="4"
+
+          />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_weight="1"
+            >
+
+        <TextView
+            android:id="@+id/emp_name"
+            style="@style/edittextsty2"
+
+
+            android:layout_width="match_parent"
+            android:hint="job_description"
+android:layout_marginTop="6dp"
+            />
+        <TextView
+            android:id="@+id/emp_phone"
+            style="@style/edittextsty2"
+
+
+            android:layout_width="match_parent"
+            android:hint="@string/Phone_hint"
+            android:layout_marginTop="6dp"
+
+            />
+        </LinearLayout>
+</LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="11dp"
+        android:layout_below="@id/la1"
+        android:background="@color/viewcolor"
+
+
+
+        android:visibility="visible" />
+
+
+</LinearLayout>
+
+
+
+    </androidx.cardview.widget.CardView>

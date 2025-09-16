@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<color name="colorPrimary">#0bab7b</color>
+<color name="colorPrimaryDark">#00574B</color>
+<color name="colorAccent">#D81B60</color>
+<color name="bordercolor">#B6B6B6</color>
+<color name="viewcolor">#B6B6B6</color>
+<color name="backcolor">#AfffFf</color>
+
+<color name="dialogbackcolor">#ffeeee</color>
+<color name="super_light_grey">#FAFAFA</color>
+<color name="line_grey">#D7D7D7</color>
+<color name="black_87pc">#DD000000</color>
+
+<color name="light_grey">#D4D4D4</color>
+<color name="bg_light_grey">#E9E9E9</color>
+<color name="dark_grey">#A8A8A8</color>
+<color name="signback">#efeffd</color>
+<color name="backgroundtextcolor">#121111</color>
+<color name="dilogebackgroundcolor">#414643</color>
+<color name="tabbackgroundcolor">#a1c1e1</color>
+<color name="edittextbackground">#fff</color>
+<color name="edittextcolortext">#000</color>
+<color name="edittextcolorhint">#000</color>
+<color name="loginbackground">#F1F1F1</color>
+<color name="loginbackground2">#433333</color>
+<color name="edittextcolortextregpat">#fff</color>
+<color name="red">#cf292f</color>
+<color name="titlecolor">#00a6aa</color>
+<color name="labelcolor">#01cfd2</color>
+<color name="bacgroundbutton">#008577</color>
+<color name="bacgroundbutton2">#4dd1c3</color>
+<color name="QRCodeWhiteColor">#ffffff</color>
+
+<color name="QRCodeBlackColor">#000000</color>
+
+
+<color name="colorAback">#2eb482</color>
+<color name="colorTextPrimary">#FFFFFF</color>
+<color name="colorTextDisable">#66FFFFFF</color>
+<color name="title">#e9e9e9</color>
+<color name="textPrimary">#f5f5f5</color>
+<color name="textPrimaryDark">#7fff</color>
+<color name="textPrimarycolor">#d00e0e0e</color>
+<color name="errorText">#FF3B30</color>
+<!--colors for profile-->
+<color name="profilePrimaryDark">#FF3B30</color>
+<color name="profileAccentColor">#F7F7F7</color>
+<color name="whiteTextColor">#fff</color>
+<color name="profileBackground">#fff</color>
+<color name="blackTextColor">#000</color>
+<color name="profileEditTextColor">#707070</color>
+<color name="gold">#ffc940</color>
+<color name="materialGrey">#F5F5F5</color>
+<color name="materialDarkGrey">#DFDFDF</color>
+
+<color name="mapboxWhite">#FFFFFF</color>
+
+<color name="mapboxGreenDark">#269561</color>
+<color name="mapboxGreen">#33c377</color>
+<color name="mapboxGreenLight">#afdec5</color>
+<color name="mapboxGreenFaint">#e8f5ee</color>
+
+<color name="mapboxBlue">#4264fb</color>
+<color name="mapboxBlueDark">#314ccd</color>
+<color name="mapboxBlueLight">#aab7ef</color>
+<color name="mapboxBlueFaint">#edf0fd</color>
+
+<color name="mapboxGrayDark">#273d56</color>
+<color name="mapboxGrayDark10">#476483</color>
+<color name="mapboxGrayExtraDark">#2d3c4f</color>
+<color name="mapboxGray">#607d9c</color>
+<color name="mapboxGrayLight">#c6d2e1</color>
+<color name="mapboxGrayFaint">#f4f7fb</color>
+
+<color name="mapboxPinkDark">#b43b71</color>
+<color name="mapboxPink">#ee4e8b</color>
+<color name="mapboxPinkLight">#f8c8da</color>
+<color name="mapboxPinkFaint">#fbe5ee</color>
+
+<color name="mapboxPurpleDark">#5a3fc0</color>
+<color name="mapboxPurpleDark10">#5E3AD2</color>
+<color name="mapboxPurple">#7753eb</color>
+<color name="mapboxPurpleLight">#c5b9eb</color>
+<color name="mapboxPurpleLight10">#916DFF</color>
+<color name="mapboxPurpleFaint">#f2effa</color>
+
+<color name="mapboxTealDark">#136174</color>
+<color name="mapboxTeal">#11b4da</color>
+<color name="mapboxTealLight">#a4deeb</color>
+<color name="mapboxTealFaint">#d7f1f6</color>
+
+<color name="mapboxOrangeDark">#ba7334</color>
+<color name="mapboxOrange">#f79640</color>
+<color name="mapboxOrangeLight">#fbcea6</color>
+<color name="mapboxOrangeFaint">#feefe2</color>
+
+<color name="mapboxRedDark">#ba3b3f</color>
+<color name="mapboxRed">#f74e4e</color>
+<color name="mapboxRedLight">#f6b7b7</color>
+<color name="mapboxRedFaint">#fbe5e5</color>
+
+<color name="mapboxYellowDark">#a4a62d</color>
+<color name="mapboxYellow">#d9d838</color>
+<color name="mapboxYellowLight">#FFF5A0</color>
+<color name="mapboxYellowFaint">#FCFCDF</color>
+
+<!-- FAB menu colors -->
+<color name="black_semi_transparent">#B2000000</color>
+<color name="half_black">#808080</color>
+<color name="white_pressed">#f1f1f1</color>
+
+
+<color name="colorPrimaryDark2">#00574B</color>
+<color name="colorAccent22">#6e70f9</color>
+
+<color name="colorAccent2">#ecebeb</color>
+
+<!--colors for light mode-->
+<color name="contentBodyColor">#FCFCFC</color>
+<color name="contentTextColor">#020000</color>
+<color name="imageBorderColor">#E01E7A</color>
+<color name="miniTitle">#2A2E43</color>
+
+
+<color name="blck">#000000</color>
+<color name="white">#fff</color>
+<color name="headings">#3797CF</color>
+<color name="grey">#E5E5E5</color>
+<color name="followersBg">#65DCE5</color>
+<color name="azur">#F1F5F8</color>
+<color name="darkgray">#6c6c6c</color>
+<color name="startblue">#09c6df</color>
+<color name="endblue">#0bccef</color>
+<color name="black">#000000</color>
+<color name="address">#2F7092</color>
+<color name="followers">#0D5D98</color>
+<color name="solidCircle">#AAFFFFFF</color>
+<color name="circleBorder">#50FFFFFF</color>
+<color name="gradEnd">#67EFC8</color>
+<color name="gradStart">#63C9FF</color>
+<color name="followingBg">#49BEFF</color>
+<color name="accent">#fff</color>
+
+</resources>
+

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+
+
+    >
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:orientation="vertical"
+    android:layoutDirection="ltr"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    android:layout_marginBottom="6dp"
+
+    app:layout_constraintBottom_toTopOf="@id/navigation"
+
+ >
+
+<LinearLayout
+
+
+
+
+
+
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:id="@+id/title"
+    android:background="@drawable/linearborder3"
+
+    >
+
+
+<LinearLayout
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/listtextborder"
+
+    android:layout_weight="1"
+   >
+    <TextView
+        style="@style/titletextStyled"
+        android:textSize="@dimen/title_text"
+        android:text="name"
+
+        />
+</LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/listtextborder"
+
+
+
+
+        >
+    <TextView
+        style="@style/wraptextStyled"
+
+        android:text="Date"
+        android:layout_width="75dp"
+        android:textSize="@dimen/title_text"
+
+        />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+
+
+        android:background="@drawable/listtextborder"
+        >
+        <TextView
+            style="@style/wraptextStyled"
+
+            android:text=" Time In "
+            android:textSize="@dimen/title_text"
+            android:layout_width="53dp"
+
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+
+
+        android:background="@drawable/listtextborder"
+        >
+        <TextView
+            style="@style/wraptextStyled"
+
+            android:text="Time Out"
+            android:textSize="@dimen/title_text"
+            android:layout_width="56dp"
+
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/listtextborder"
+
+
+        >
+    <TextView
+        style="@style/wraptextStyled"
+        android:text="Status"
+       android:layout_width="49dp"
+        android:textSize="@dimen/title_text"
+        />
+    </LinearLayout>
+
+</LinearLayout>
+
+<androidx.recyclerview.widget.RecyclerView
+    android:id="@+id/recy_view2"
+
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    >
+
+
+</androidx.recyclerview.widget.RecyclerView>
+</LinearLayout>
+
+<com.google.android.material.bottomnavigation.BottomNavigationView
+android:id="@+id/navigation"
+android:layout_width="0dp"
+android:layout_height="wrap_content"
+android:layout_marginStart="0dp"
+android:layout_marginEnd="0dp"
+    app:itemIconTint="@color/colorPrimary"
+    app:itemTextColor="@color/colorPrimary"
+android:background="?android:attr/windowBackground"
+app:layout_constraintBottom_toBottomOf="parent"
+app:layout_constraintLeft_toLeftOf="parent"
+app:layout_constraintRight_toRightOf="parent"
+app:menu="@menu/navigation" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+

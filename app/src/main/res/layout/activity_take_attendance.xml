@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_height="match_parent">
+
+        <com.mapbox.mapboxsdk.maps.MapView
+            android:id="@+id/mapView2"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginBottom="6dp"
+
+            app:layout_constraintBottom_toTopOf="@id/navigation"
+            >
+
+
+
+
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:gravity="center"
+    android:layout_marginBottom="44dp"
+    android:orientation="horizontal">
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+           android:textColor="@color/whiteTextColor"
+            android:text="Check In"
+            android:padding="10dp"
+            android:textStyle="bold"
+            android:id="@+id/check_checkin"
+            android:onClick="onclickk"
+            android:layout_marginRight="33dp"
+            android:layout_marginLeft="22dp"
+            android:background="@drawable/butonnborder"
+            android:paddingRight="10dp"/>
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+             android:textColor="@color/whiteTextColor"
+                    android:text="Check Out"
+                    android:layout_marginRight="33dp"
+                    android:layout_marginLeft="22dp"
+android:id="@+id/check_checkout"
+                    android:onClick="onclickk"
+                    android:padding="10dp"
+                    android:textStyle="bold"
+                 android:background="@drawable/butonnborder"
+                    android:paddingRight="10dp"/>
+</LinearLayout>
+        </com.mapbox.mapboxsdk.maps.MapView>
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/navigation"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="0dp"
+            android:layout_marginEnd="0dp"
+            app:itemIconTint="@color/colorPrimary"
+            app:itemTextColor="@color/colorPrimary"
+            android:background="?android:attr/windowBackground"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:menu="@menu/navigation" />
+</androidx.constraintlayout.widget.ConstraintLayout>

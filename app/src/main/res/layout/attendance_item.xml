@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+
+
+    android:background="@drawable/linearborder3"
+
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+
+    >
+
+
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/listtextborder"
+
+
+        android:layout_weight="1"
+
+        >
+        <TextView
+            style="@style/listtextStyled"
+            android:id="@+id/name"
+
+            android:text="hello"
+            android:textSize="@dimen/title_text"
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+
+
+        android:background="@drawable/listtextborder"
+        >
+        <TextView
+            style="@style/wraptextStyled"
+            android:id="@+id/date"
+            android:text=" 31/12/2021 "
+            android:textSize="@dimen/title_text"
+            android:layout_width="75dp"
+
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+
+
+        android:background="@drawable/listtextborder"
+        >
+        <TextView
+            style="@style/wraptextStyled"
+            android:id="@+id/time_in"
+            android:text=" ....... "
+            android:textSize="@dimen/title_text"
+            android:layout_width="53dp"
+
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+
+
+        android:background="@drawable/listtextborder"
+        >
+        <TextView
+            style="@style/wraptextStyled"
+            android:id="@+id/time_out"
+            android:text=" ....... "
+            android:textSize="@dimen/title_text"
+            android:layout_width="56dp"
+
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/list_item_h"
+        android:background="@drawable/listtextborder"
+
+
+        android:gravity="center"
+
+        >
+        <TextView
+            style="@style/wraptextStyled"
+            android:textSize="@dimen/title_text"
+            android:text="State"
+            android:layout_width="49dp"
+            android:id="@+id/state"
+            android:layout_marginLeft="2dp"
+            android:layout_marginRight="2dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
+            android:background="@drawable/ontime_background"
+            android:layout_height="wrap_content"
+            />
+
+    </LinearLayout>
+</LinearLayout>
